@@ -1,3 +1,6 @@
+2026-12-14
+ - cspot minor fixes
+ 
 2026-10-09
  - blank stat struct in stdout_fstat to avoid newlib using a large buffer on each stack for logs (crash when telnet activated)
  - fix WM8978 register initialiaztion for stereo audio
